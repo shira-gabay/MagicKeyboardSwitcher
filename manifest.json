@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Magic Keyboard Switcher",
+  "version": "2.2",
+  "description": "המרת טקסט שנכתב בשפה הלא נכונה (עברית/אנגלית) לפי מיפוי מקלדת.",
+  "permissions": [
+    "contextMenus",
+    "scripting",
+    "activeTab",
+    "commands"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "128": "icon.png"
+    },
+    "default_title": "Magic Keyboard Switcher"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "commands": {
+    "fix_text_shortcut": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+X"
+      },
+      "description": "תקן טקסט שנבחר"
+    }
+  }
+}
